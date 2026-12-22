@@ -2,7 +2,7 @@
 
 **Senior Advisor · Solution Architect · Developer · Scrum Master**
 
-I specialise in intelligent automation, agentic AI and system integration. I work primarily with **Microsoft Power Platform**, particularly **Power Automate Desktop**, **Power Automate cloud flows**, **Power Apps** and **Copilot Studio**. I started developing RPA solutions in 2023 with UiPath.
+My main focus is **solution architecture and hands-on development** on **Microsoft Power Platform**. I build apps in Power Apps, create cloud flows in Power Automate and automate desktop tasks with Power Automate Desktop. I also work with Copilot Studio, agentic AI and system integration. I started developing RPA solutions with UiPath in 2023.
 
 [Portfolio](https://samad-solutions.github.io/) · [LinkedIn](https://www.linkedin.com/in/samad-ismayilov-b3769982/)
 
@@ -17,10 +17,11 @@ I combine hands-on development with solution architecture, technical advisory wo
 | Area | Tools |
 | --- | --- |
 | Microsoft Power Platform | Power Automate Desktop, Power Automate cloud flows, Power Apps, Copilot Studio |
-| Robotic process automation | UiPath |
+| Robotic process automation (RPA) | Power Automate Desktop, UiPath |
 | Agentic AI and search | Microsoft Foundry, Azure AI Search, Model Context Protocol (MCP) |
 | System integration | REST APIs |
-| Development tools | GitHub Copilot, Codex |
+| Development tools | GitHub Copilot, Codex, Claude Code, Git, GitHub Actions |
+| Programming languages | Python and SQL (basic proficiency) |
 
 ## Featured project
 
